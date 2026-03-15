@@ -256,9 +256,9 @@
 						into <NumpadArrows dirs={[6, 2, 3]} /> punch
 						<NumpadArrows dirs={[6, 2, 3]} />
 						kick. The shoryuken should be pretty clear, you are doing the input fair and square. It's
-						harder to know why the super comes out without two quarter circles. Most games allow you
-						to miss an input or two in complex motions like supers. The full series of inputs should
-						looks something like <NumpadArrows dirs={[2]} /> mk
+						harder to know why the super comes out without two quarter circles. Most games allow you to
+						miss an input or two in complex motions like supers. The full series of inputs should looks
+						something like <NumpadArrows dirs={[2]} /> mk
 						<NumpadArrows dirs={[6, 2, 3]} />
 						p
 						<NumpadArrows dirs={[6, 2, 3]} />
@@ -438,8 +438,8 @@
 							Full disclosure: The approach is not originally mine, but I can't remember where I
 							took the initial version from. I do remember heavily modifying the code, as I remember
 							the original version wanted to do more in the states than I did and the noise was
-							unnecessary here. It was hard to think of something <i>special</i> for this one, as it
-							was a very smooth project.
+							unnecessary here. It was hard to think of something <i>special</i> for this one, as it was
+							a very smooth project.
 						</p>
 					</div>
 					<img
@@ -629,8 +629,8 @@
 
 			<h2>The end</h2>
 			<p>
-				Thanks for reading, you can get <a href="/">back to the blog</a>. If any of this seems
-				helpful or interesting, get in contact:
+				Thanks for reading, you read more about what I do on my <a href="/blog">blog</a>. If any of
+				this seems helpful or interesting, get in contact:
 			</p>
 			<div class="padded">
 				<Socials />
