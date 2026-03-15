@@ -14,18 +14,18 @@
 		{
 			link: 'https://bsky.app/profile/haihala.bsky.social',
 			text: 'Bluesky',
-			image:
-				'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Bluesky_Logo.svg/1159px-Bluesky_Logo.svg.png'
+			image: 'https://web-cdn.bsky.app/static/favicon-32x32.png'
 		},
 		{
 			link: 'https://www.linkedin.com/in/eero-haihala/',
 			text: 'Linkedin',
-			image: 'https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png'
+			// Linkedin CDN
+			image: 'https://static.licdn.com/aero-v1/sc/h/3loy7tajf3n0cho89wgg0fjre'
 		},
 		{
 			link: 'https://hajhawa.itch.io/',
 			text: 'Itch.io',
-			image: 'https://static-00.iconduck.com/assets.00/itch-io-icon-2048x2048-i6hzclad.png'
+			image: 'https://itch.io/favicon.ico'
 		},
 		{
 			link: 'mailto:eero.haihala@gmail.com',
