@@ -4,7 +4,7 @@ tagline: 'Adapting to reality'
 createdAt: '2026-12-14T18:31+02:00'
 tags: ['fighters', 'design']
 draft: true
-wordCount: 4831
+wordCount: 4852
 ---
 
 # Note to self
